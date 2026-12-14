@@ -3,6 +3,6 @@
 - GitHub
 
 #Comandos
-- ls
+- lt
 - cd
 ...
