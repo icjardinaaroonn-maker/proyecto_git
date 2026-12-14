@@ -3,6 +3,6 @@
 - GitHub
 
 #Comandos
-- lt
+- lawgwagawg
 - cd
 ...
