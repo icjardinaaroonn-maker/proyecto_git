@@ -3,6 +3,6 @@
 - GitHub
 
 #Comandos
-- lt
+- vhj
 - cd
 ...
